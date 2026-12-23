@@ -9,3 +9,4 @@
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/bin/Debug/net8.0/JobTracker.Domain.dll
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/bin/Debug/net8.0/JobTracker.Domain.pdb
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/obj/Debug/net8.0/ref/JobTracker.Domain.dll
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/obj/Debug/net8.0/JobTracker.Domain.sourcelink.json

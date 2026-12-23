@@ -1,0 +1,11 @@
+<div class="text-box"
+     [class.collapsed]="isLong() && !expanded()"
+     [class.scrollable]="expanded()">
+  <pre>{{ text() || 'Not saved' }}</pre>
+</div>
+
+@if (isLong()) {
+  <button type="button" class="toggle" (click)="toggle()">
+    {{ expanded() ? 'Show less' : 'Show more' }}
+  </button>
+}

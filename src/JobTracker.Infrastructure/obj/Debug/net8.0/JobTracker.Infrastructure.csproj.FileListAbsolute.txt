@@ -17,3 +17,4 @@
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/bin/Debug/net8.0/JobTracker.Infrastructure.pdb
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/obj/Debug/net8.0/JobTracker.Infrastructure.genruntimeconfig.cache
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/obj/Debug/net8.0/ref/JobTracker.Infrastructure.dll
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/obj/Debug/net8.0/JobTracker.Infrastructure.sourcelink.json

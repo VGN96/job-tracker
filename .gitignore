@@ -1,1 +1,21 @@
-/.env
+# .NET build output
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Secrets and local logs
+.env
+*.log
+
+# Editors and OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+
+# Angular build output and dependencies
+web/node_modules/
+web/.angular/
+web/dist/
+web/out-tsc/

@@ -148,3 +148,4 @@
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/bin/Debug/net8.0/JobTracker.Api.pdb
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj/Debug/net8.0/JobTracker.Api.genruntimeconfig.cache
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj/Debug/net8.0/ref/JobTracker.Api.dll
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj/Debug/net8.0/JobTracker.Api.sourcelink.json
