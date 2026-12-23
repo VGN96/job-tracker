@@ -13,3 +13,4 @@
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/refint/JobTracker.Application.dll
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.pdb
 /Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/ref/JobTracker.Application.dll
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.sourcelink.json

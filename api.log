@@ -93,7 +93,56 @@ Unhandled exception. System.IO.IOException: Failed to bind to address http://127
    at Program.<Main>$(String[] args) in /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/Program.cs:line 64
 dotnet watch ❌ [JobTracker.Api (net8.0)] Exited with error code 134
 dotnet watch ⏳ Waiting for a file to change before restarting ...
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  JobTracker.Domain -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/bin/Debug/net8.0/JobTracker.Domain.dll
+  JobTracker.Application -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Application.dll
+  JobTracker.Infrastructure -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/bin/Debug/net8.0/JobTracker.Infrastructure.dll
+  JobTracker.Api -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/bin/Debug/net8.0/JobTracker.Api.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:56.82
+dotnet watch ⌚ Loading projects ...
+dotnet watch ⌚ Loaded 4 project(s) in 3.6s.
+dotnet watch ❌ Failed to read '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json': Could not find a part of the path '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json'.
+Using launch settings from src/JobTracker.Api/Properties/launchSettings.json...
+dotnet watch ⌚ Waiting for changes
+Unhandled exception. Microsoft.Data.SqlClient.SqlException (0x80131904): Login failed for user 'sa'.
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass18_0.<Exists>b__0(DateTime giveUp)
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.<>c__DisplayClass12_0`2.<Execute>b__0(DbContext _, TState s)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.Exists(Boolean retryOnNotExists)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.Exists()
+   at Microsoft.EntityFrameworkCore.Migrations.HistoryRepository.Exists()
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.Migrate(String targetMigration)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.Migrate(DatabaseFacade databaseFacade)
+   at Program.<Main>$(String[] args) in /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/Program.cs:line 22
+ClientConnectionId:612ec3e5-a5db-4180-9a2e-1c2aab6b231d
+Error Number:18456,State:1,Class:14
+dotnet watch ❌ [JobTracker.Api (net8.0)] Exited with error code 134
+dotnet watch ⏳ Waiting for a file to change before restarting ...
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        info: Microsoft.EntityFrameworkCore.Database.Command[20101]
       Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
       SELECT [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
       FROM [Applications] AS [a]
@@ -104,155 +153,185 @@ info: Microsoft.EntityFrameworkCore.Database.Command[20101]
       SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
       FROM (
           SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-          FROM [Applications] AS [a]
-          WHERE [a].[Id] = @__id_0
-      ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (23ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+           Determining projects to restore...
+  All projects are up-to-date for restore.
+  JobTracker.Domain -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/bin/Debug/net8.0/JobTracker.Domain.dll
+  JobTracker.Application -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Application.dll
+  JobTracker.Infrastructure -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/bin/Debug/net8.0/JobTracker.Infrastructure.dll
+  JobTracker.Api -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/bin/Debug/net8.0/JobTracker.Api.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:54.81
+dotnet watch ⌚ Loading projects ...
+dotnet watch ⌚ Loaded 4 project(s) in 2.9s.
+dotnet watch ❌ Failed to read '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json': Could not find a part of the path '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json'.
+Using launch settings from src/JobTracker.Api/Properties/launchSettings.json...
+dotnet watch ⌚ Waiting for changes
+_id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
       SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
       FROM (
           SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
           FROM [Applications] AS [a]
           WHERE [a].[Id] = @__id_0
       ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (13ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM (
-          SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-          FROM [Applications] AS [a]
-          WHERE [a].[Id] = @__id_0
-      ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (245ms) [Parameters=[@__application_Id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM (
-          SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-          FROM [Applications] AS [a]
-          WHERE [a].[Id] = @__application_Id_0
-      ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (113ms) [Parameters=[@p3='?' (DbType = Guid), @p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
-      SET IMPLICIT_TRANSACTIONS OFF;
-      SET NOCOUNT ON;
-      UPDATE [Applications] SET [CurrentSalary] = @p0, [ExpectedSalary] = @p1, [YearsOfExperience] = @p2
-      OUTPUT 1
-      WHERE [Id] = @p3;
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (7ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM (
-          SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-          FROM [Applications] AS [a]
-          WHERE [a].[Id] = @__id_0
-      ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (9ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM [Applications] AS [a]
-      LEFT JOIN [StatusChanges] AS [s] ON [a].[Id] = [s].[ApplicationId]
-      ORDER BY [a].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (8ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM (
-          SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-          FROM [Applications] AS [a]
-          WHERE [a].[Id] = @__id_0
-      ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (7ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM (
-          SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-          FROM [Applications] AS [a]
-          WHERE [a].[Id] = @__id_0
-      ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (9ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-      FROM [Applications] AS [a]
-      WHERE [a].[Id] = @__id_0
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (102ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SET IMPLICIT_TRANSACTIONS OFF;
-      SET NOCOUNT ON;
-      DELETE FROM [Applications]
-      OUTPUT 1
-      WHERE [Id] = @p0;
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM [Applications] AS [a]
-      LEFT JOIN [StatusChanges] AS [s] ON [a].[Id] = [s].[ApplicationId]
-      ORDER BY [a].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (8ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM (
-          SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-          FROM [Applications] AS [a]
-          WHERE [a].[Id] = @__id_0
-      ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (4ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM (
-          SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-          FROM [Applications] AS [a]
-          WHERE [a].[Id] = @__id_0
-      ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (5ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-      FROM [Applications] AS [a]
-      WHERE [a].[Id] = @__id_0
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (12ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SET IMPLICIT_TRANSACTIONS OFF;
-      SET NOCOUNT ON;
-      DELETE FROM [Applications]
-      OUTPUT 1
-      WHERE [Id] = @p0;
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM [Applications] AS [a]
-      LEFT JOIN [StatusChanges] AS [s] ON [a].[Id] = [s].[ApplicationId]
-      ORDER BY [a].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (6ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
-      SELECT [t].[Id], [t].[AppliedOn], [t].[Company], [t].[CurrentSalary], [t].[ExpectedSalary], [t].[FollowUpOn], [t].[JobDescription], [t].[Role], [t].[Status], [t].[SubmittedAnswers], [t].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM (
-          SELECT TOP(1) [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience]
-          FROM [Applications] AS [a]
-          WHERE [a].[Id] = @__id_0
-      ) AS [t]
-      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[ApplicationId]
-      ORDER BY [t].[Id]
-info: Microsoft.EntityFrameworkCore.Database.Command[20101]
-      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT [a].[Id], [a].[AppliedOn], [a].[Company], [a].[CurrentSalary], [a].[ExpectedSalary], [a].[FollowUpOn], [a].[JobDescription], [a].[Role], [a].[Status], [a].[SubmittedAnswers], [a].[YearsOfExperience], [s].[Id], [s].[ApplicationId], [s].[ChangedAtUtc], [s].[Status]
-      FROM [Applications] AS [a]
-      LEFT JOIN [StatusChanges] AS [s] ON [a].[Id] = [s].[ApplicationId]
-      ORDER BY [a].[Id]
-dotnet watch ⌚ File updated: ./src/JobTracker.Api/appsettings.json
-dotnet watch ⌚ No managed code changes to apply.
+      LEFT JOIN [StatusChanges] AS [s] ON [t].[Id] = [s].[Ap  Determining projects to restore...
+  All projects are up-to-date for restore.
+  JobTracker.Domain -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/bin/Debug/net8.0/JobTracker.Domain.dll
+  JobTracker.Application -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Application.dll
+  JobTracker.Infrastructure -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/bin/Debug/net8.0/JobTracker.Infrastructure.dll
+  JobTracker.Api -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/bin/Debug/net8.0/JobTracker.Api.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:55.92
+dotnet watch ⌚ Loading projects ...
+dotnet watch ⌚ Loaded 4 project(s) in 3.9s.
+dotnet watch ❌ Failed to read '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json': Could not find a part of the path '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json'.
+Using launch settings from src/JobTracker.Api/Properties/launchSettings.json...
+dotnet watch ⌚ Waiting for changes
+Unhandled exception. Microsoft.Data.SqlClient.SqlException (0x80131904): Login failed for user 'sa'.
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass18_0.<Exists>b__0(DateTime giveUp)
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.<>c__DisplayClass12_0`2.<Execute>b__0(DbContext _, TState s)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.Exists(Boolean retryOnNotExists)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.Exists()
+   at Microsoft.EntityFrameworkCore.Migrations.HistoryRepository.Exists()
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.Migrate(String targetMigration)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.Migrate(DatabaseFacade databaseFacade)
+   at Program.<Main>$(String[] args) in /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/Program.cs:line 22
+ClientConnectionId:41f72044-4662-47d5-af6e-1f9a915d526f
+Error Number:18456,State:1,Class:14
+dotnet watch ❌ [JobTracker.Api (net8.0)] Exited with error code 134
+dotnet watch ⏳ Waiting for a file to change before restarting ...
+net8.0/rjsmrazor.dswa.cache.json' because it is being used by another process. [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException) [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode) [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at System.IO.File.OpenWrite(String path) [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at Microsoft.AspNetCore.StaticWebAssets.Tasks.DefineStaticWebAssets.DefineStaticWebAssetsCache.WriteCacheManifest() [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at Microsoft.AspNetCore.StaticWebAssets.Tasks.DefineStaticWebAssets.Execute() [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+
+Build FAILED.
+
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error : System.IO.IOException: The process cannot access the file '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj/Debug/net8.0/rjsmrazor.dswa.cache.json' because it is being used by another process. [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException) [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode) [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at System.IO.File.OpenWrite(String path) [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at Microsoft.AspNetCore.StaticWebAssets.Tasks.DefineStaticWebAssets.DefineStaticWebAssetsCache.WriteCacheManifest() [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/Sdks/Microsoft.NET.Sdk.StaticWebAssets/targets/Microsoft.NET.Sdk.StaticWebAssets.JSModules.targets(428,5): error :    at Microsoft.AspNetCore.StaticWebAssets.Tasks.DefineStaticWebAssets.Execute() [/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/JobTracker.Api.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:46.80
+dotnet watch ⌚ Loading projects ...
+dotnet watch ⌚ Loaded 4 project(s) in 2.9s.
+dotnet watch ❌ Failed to read '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json': Could not find a part of the path '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json'.
+dotnet watch ⌚ Fix the error to continue or press Ctrl+C to exit.
+e changes.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+dotnet watch ⌚ [JobTracker.Api (net8.0)] Exited
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  JobTracker.Domain -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/bin/Debug/net8.0/JobTracker.Domain.dll
+CSC : error CS2012: Cannot open '/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.dll' for writing -- The process cannot access the file '/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.dll' because it is being used by another process. [/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/JobTracker.Application.csproj]
+
+Build FAILED.
+
+CSC : error CS2012: Cannot open '/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.dll' for writing -- The process cannot access the file '/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.dll' because it is being used by another process. [/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/JobTracker.Application.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:24.66
+dotnet watch ⌚ Loading projects ...
+dotnet watch ⌚ Loaded 4 project(s) in 5.4s.
+dotnet watch ❌ Failed to read '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json': Could not find a part of the path '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json'.
+dotnet watch ⌚ Fix the error to continue or press Ctrl+C to exit.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Determining projects to restore...
+  All projects are up-to-date for restore.
+  JobTracker.Domain -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/bin/Debug/net8.0/JobTracker.Domain.dll
+  JobTracker.Application -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Application.dll
+  JobTracker.Infrastructure -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/bin/Debug/net8.0/JobTracker.Infrastructure.dll
+  JobTracker.Api -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/bin/Debug/net8.0/JobTracker.Api.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:57.01
+dotnet watch ⌚ Loading projects ...
+dotnet watch ⌚ Loaded 4 project(s) in 3.0s.
+dotnet watch ❌ Failed to read '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json': Could not find a part of the path '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json'.
+Using launch settings from src/JobTracker.Api/Properties/launchSettings.json...
+dotnet watch ⌚ Waiting for changes
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Determining projects to restore...
+  All projects are up-to-date for restore.
+  JobTracker.Domain -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/bin/Debug/net8.0/JobTracker.Domain.dll
+  JobTracker.Application -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Application.dll
+  JobTracker.Infrastructure -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/bin/Debug/net8.0/JobTracker.Infrastructure.dll
+  JobTracker.Api -> /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/bin/Debug/net8.0/JobTracker.Api.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:47.22
+dotnet watch ⌚ Loading projects ...
+dotnet watch ⌚ Loaded 4 project(s) in 4.9s.
+dotnet watch ❌ Failed to read '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json': Could not find a part of the path '/Users/vaishali/Projects/job-tracker/src/JobTracker.Api/obj\Debug/net8.0/staticwebassets.development.json'.
+Using launch settings from src/JobTracker.Api/Properties/launchSettings.json...
+dotnet watch ⌚ Waiting for changes
+Unhandled exception. Microsoft.Data.SqlClient.SqlException (0x80131904): Login failed for user 'sa'.
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass18_0.<Exists>b__0(DateTime giveUp)
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.<>c__DisplayClass12_0`2.<Execute>b__0(DbContext _, TState s)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.Exists(Boolean retryOnNotExists)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.Exists()
+   at Microsoft.EntityFrameworkCore.Migrations.HistoryRepository.Exists()
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.Migrate(String targetMigration)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.Migrate(DatabaseFacade databaseFacade)
+   at Program.<Main>$(String[] args) in /Users/vaishali/Projects/job-tracker/src/JobTracker.Api/Program.cs:line 22
+ClientConnectionId:dbf9028f-6f4b-4e21-9191-45af496f8ee4
+Error Number:18456,State:1,Class:14
+dotnet watch ❌ [JobTracker.Api (net8.0)] Exited with error code 134
+dotnet watch ⏳ Waiting for a file to change before restarting ...
