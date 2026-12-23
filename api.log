@@ -254,3 +254,5 @@ info: Microsoft.EntityFrameworkCore.Database.Command[20101]
       FROM [Applications] AS [a]
       LEFT JOIN [StatusChanges] AS [s] ON [a].[Id] = [s].[ApplicationId]
       ORDER BY [a].[Id]
+dotnet watch ⌚ File updated: ./src/JobTracker.Api/appsettings.json
+dotnet watch ⌚ No managed code changes to apply.
