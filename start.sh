@@ -5,6 +5,8 @@ cd "$(dirname "$0")"
 
 if [ -f .env ]; then set -a; . ./.env; set +a; fi
 : "${SA_PASSWORD:?Add SA_PASSWORD to .env}"
+: "${JWT_KEY:?Add JWT_KEY to .env}"
+export Jwt__Key="$JWT_KEY"
 export ConnectionStrings__JobTracker="Server=localhost,1433;Database=JobTracker;User Id=sa;Password=${SA_PASSWORD};TrustServerCertificate=True"
 export NG_CLI_ANALYTICS=false
 

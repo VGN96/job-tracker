@@ -12,9 +12,10 @@ public static class ApplicationMapper
                 .Select(h => new StatusChange((ApplicationStatus)h.Status, h.ChangedAtUtc)),
             r.YearsOfExperience, r.CurrentSalary, r.ExpectedSalary);
 
-    public static ApplicationRecord ToRecord(JobApplication a) => new()
+    public static ApplicationRecord ToRecord(JobApplication a, string ownerId) => new()
     {
         Id = a.Id,
+        OwnerId = ownerId,
         Company = a.Company,
         Role = a.Role,
         AppliedOn = a.AppliedOn,

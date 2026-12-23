@@ -3,6 +3,8 @@ namespace JobTracker.Infrastructure.Persistence;
 public sealed class ApplicationRecord
 {
     public Guid Id { get; set; }
+    /// <summary>The Identity user who owns this application. Null only for rows created before accounts existed.</summary>
+    public string? OwnerId { get; set; }
     public string Company { get; set; } = "";
     public string Role { get; set; } = "";
     public DateOnly AppliedOn { get; set; }

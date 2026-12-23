@@ -1,0 +1,23 @@
+<div class="auth-card glass">
+  <h1>Create account</h1>
+  <p class="muted">Passwords need at least 8 characters, with upper and lower case letters, a number, and a symbol.</p>
+
+  @if (error()) { <p class="error">{{ error() }}</p> }
+
+  <form (ngSubmit)="submit()">
+    <label>Email
+      <input name="email" type="email" required [(ngModel)]="email" autocomplete="email" />
+    </label>
+    <label>Password
+      <input name="password" type="password" required [(ngModel)]="password" autocomplete="new-password" />
+    </label>
+    <label>Confirm password
+      <input name="confirm" type="password" required [(ngModel)]="confirm" autocomplete="new-password" />
+    </label>
+    <button type="submit" class="cta wide" [disabled]="busy()">
+      {{ busy() ? 'Creating…' : 'Create account' }}
+    </button>
+  </form>
+
+  <p class="muted">Already registered? <a routerLink="/login">Sign in</a></p>
+</div>
