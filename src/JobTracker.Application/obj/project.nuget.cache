@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "jry4Yr9N8yo=",
+  "success": true,
+  "projectFilePath": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/JobTracker.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/vaishali/.nuget/packages/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "/Users/vaishali/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}

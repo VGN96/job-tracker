@@ -1,0 +1,249 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/JobTracker.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/JobTracker.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/JobTracker.Application.csproj",
+        "projectName": "JobTracker.Application",
+        "projectPath": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/JobTracker.Application.csproj",
+        "packagesPath": "/Users/vaishali/.nuget/packages/",
+        "outputPath": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/vaishali/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/JobTracker.Domain.csproj": {
+                "projectPath": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/JobTracker.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/JobTracker.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/JobTracker.Domain.csproj",
+        "projectName": "JobTracker.Domain",
+        "projectPath": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/JobTracker.Domain.csproj",
+        "packagesPath": "/Users/vaishali/.nuget/packages/",
+        "outputPath": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/vaishali/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/JobTracker.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/JobTracker.Infrastructure.csproj",
+        "projectName": "JobTracker.Infrastructure",
+        "projectPath": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/JobTracker.Infrastructure.csproj",
+        "packagesPath": "/Users/vaishali/.nuget/packages/",
+        "outputPath": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/vaishali/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/JobTracker.Application.csproj": {
+                "projectPath": "/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/JobTracker.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.*, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.*, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[8.*, )"
+            },
+            "RabbitMQ.Client": {
+              "target": "Package",
+              "version": "[7.3.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/vaishali/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

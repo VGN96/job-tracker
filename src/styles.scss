@@ -1,0 +1,14 @@
+
+/* Long text: wrap, collapse, and expand on demand */
+pre { white-space: pre-wrap; word-break: break-word; }
+pre.clamp {
+  max-height: 220px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(#000 65%, transparent);
+  mask-image: linear-gradient(#000 65%, transparent);
+}
+.link {
+  background: none; border: none; padding: 10px 0 0; color: #a5b4fc;
+  box-shadow: none; font-weight: 600;
+}
+.link:hover { transform: none; box-shadow: none; color: #c4b5fd; }

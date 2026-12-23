@@ -1,0 +1,15 @@
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Application.deps.json
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Application.dll
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Application.pdb
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Domain.dll
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/bin/Debug/net8.0/JobTracker.Domain.pdb
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.csproj.AssemblyReference.cache
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.AssemblyInfoInputs.cache
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.AssemblyInfo.cs
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.csproj.CoreCompileInputs.cache
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTrack.0DD19BD6.Up2Date
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.dll
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/refint/JobTracker.Application.dll
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/JobTracker.Application.pdb
+/Users/vaishali/Projects/job-tracker/src/JobTracker.Application/obj/Debug/net8.0/ref/JobTracker.Application.dll
