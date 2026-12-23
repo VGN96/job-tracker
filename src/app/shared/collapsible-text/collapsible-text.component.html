@@ -1,0 +1,6 @@
+<pre [class.collapsed]="isLong() && !expanded()">{{ text() || 'Not saved' }}</pre>
+@if (isLong()) {
+  <button type="button" class="toggle" (click)="toggle()">
+    {{ expanded() ? 'Show less' : 'Show more' }}
+  </button>
+}
